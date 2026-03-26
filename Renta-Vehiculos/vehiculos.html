@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehículos | Aventura Rentals</title>
+
+    <!-- Bootstrap para diseño rápido -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Mi hoja de estilos personalizada -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- Barra de navegación principal -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="index.html">Aventura Rentals</a>
+
+    <!-- Botón responsive (hamburguesa) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="vehiculos.html">Vehículos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="reserva.html">Reservar</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Contenedor principal -->
+<div class="container mt-5">
+
+    <!-- Título principal de la página -->
+    <h1 class="text-center mb-4">Nuestros Vehículos</h1>
+
+    <!-- ================= CARROS ================= -->
+    <h3 class="mt-4">Carros</h3>
+
+    <div class="row">
+
+        <!-- Tarjeta de vehículo -->
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <!-- Imagen del vehículo -->
+                <img src="img/carro1.jpg" class="card-img-top img-uniforme">
+
+                <div class="card-body text-center">
+                    <h5>Toyota Corolla</h5>
+                    <p>Precio: $40 por día</p>
+
+                    <!-- Botón para ir a reservar -->
+                    <a href="reserva.html" class="btn btn-primary">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <img src="img/carro2.jpg" class="card-img-top img-uniforme">
+                <div class="card-body text-center">
+                    <h5>Honda Civic</h5>
+                    <p>Precio: $45 por día</p>
+                    <a href="reserva.html" class="btn btn-primary">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <img src="img/carro3.jpg" class="card-img-top img-uniforme">
+                <div class="card-body text-center">
+                    <h5>Hyundai Elantra</h5>
+                    <p>Precio: $38 por día</p>
+                    <a href="reserva.html" class="btn btn-primary">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ================= MOTOS ================= -->
+    <h3 class="mt-5">Motos</h3>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <img src="img/moto1.jpg" class="card-img-top img-uniforme">
+                <div class="card-body text-center">
+                    <h5>Yamaha R15</h5>
+                    <p>Precio: $25 por día</p>
+                    <a href="reserva.html" class="btn btn-success">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <img src="img/moto2.jpg" class="card-img-top img-uniforme">
+                <div class="card-body text-center">
+                    <h5>Honda CB190R</h5>
+                    <p>Precio: $22 por día</p>
+                    <a href="reserva.html" class="btn btn-success">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-vehiculo mb-4">
+                <img src="img/moto3.jpg" class="card-img-top img-uniforme">
+                <div class="card-body text-center">
+                    <h5>Italika FT150</h5>
+                    <p>Precio: $18 por día</p>
+                    <a href="reserva.html" class="btn btn-success">Reservar</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Pie de página -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>© 2026 Aventura Rentals | El Salvador</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

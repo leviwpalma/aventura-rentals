@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | Aventura Rentals</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- 🔝 NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand" href="index.html">Aventura Rentals</a>
+
+    <!-- Botón responsive (hamburguesa) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="vehiculos.html">Vehículos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="reserva.html">Reservar</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- 📞 CONTENIDO -->
+<div class="container mt-5">
+
+    <h1 class="text-center mb-4">Contáctanos</h1>
+
+    <div class="row">
+
+        <!-- 📍 Información -->
+        <div class="col-md-6">
+            <h4>Información de contacto</h4>
+            <p><strong>📍 Dirección:</strong> San Salvador, El Salvador</p>
+            <p><strong>📞 Teléfono:</strong> 1234-5678</p>
+            <p><strong>📧 Correo:</strong> aventura@rentals.com</p>
+        </div>
+
+        <!-- 📝 Formulario -->
+        <div class="col-md-6">
+            <form class="p-3 shadow bg-white rounded">
+
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Correo</label>
+                    <input type="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mensaje</label>
+                    <textarea class="form-control" rows="4" required></textarea>
+                </div>
+
+                <button class="btn btn-primary w-100">Enviar</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- 🗺️ MAPA (EXTRA PRO) -->
+<div class="container mt-5">
+    <h4 class="text-center mb-3">Ubicación</h4>
+
+    <iframe 
+        src="https://www.google.com/maps?q=San+Salvador&output=embed"
+        width="100%" 
+        height="300" 
+        style="border:0;">
+    </iframe>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>© 2026 Aventura Rentals | El Salvador</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
